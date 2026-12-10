@@ -46,12 +46,3 @@ python3 -m pytest                                       # 31 tests
 5. Map the hostname to an application, then check app and domain rules.
 6. If blocked, drop this packet and every later packet of the flow; otherwise forward.
 
-  
-## Resume bullet (only keep what you actually build and can explain)
-
-> **PCAP Traffic Classifier** | Python, pytest
-> - Built a flow-tracking DPI tool that parses Ethernet/IPv4/IPv6/TCP/UDP, reassembles TCP streams and classifies applications from TLS SNI, HTTP Host and DNS, with rule-based filtering.
-> - Wrote a 31-test pytest suite (fuzzing, reassembly, single- vs multi-process equivalence). Based on an open-source DPI design; rewritten in Python and extended.
-
-## Credits
-Based on the open-source DPI design in perryvegehan/Packet_analyzer, rewritten in Python and extended (TCP reassembly, IPv6/VLAN, suffix-based domain matching, parallel sharding, tests).
