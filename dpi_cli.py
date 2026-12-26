@@ -4,6 +4,7 @@ import argparse
 import json
 import sys
 
+
 from dpi.classifier import known_apps
 from dpi.engine import process_capture
 from dpi.pcap_io import PcapError
